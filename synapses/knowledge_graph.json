@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Route",
-        "Florida:",
-        "(US 129)",
-        "Runs",
         "(142 km)",
         "Tampines",
         "School: Tampines",
@@ -99,11 +95,13 @@
         "Herbert",
         "1st Baron",
         "Nexus-05:",
-        "biến hình"
+        "biến hình",
+        "Beskydy",
+        "Academy: Gymnázium",
+        "Located",
+        "town Frýdlant"
     ],
     "edges": [
-        "Bet --[\"bet]--> hip-hop song",
-        "Taken --[from]--> his debut",
         "Presents: --[the]--> Adventures",
         "Soubré: --[soubré]--> city southwestern",
         "Sub-prefecture --[and]--> the seat",
@@ -251,6 +249,8 @@
         "After --[studying]--> arts and",
         "Samastipur–muzaffarpur --[section:]--> The Samastipur–Muzaffarpur",
         "Caulerpa --[cactoides:]--> Caulerpa cactoides",
-        "Herbert --[austin,]--> 1st Baron"
+        "Herbert --[austin,]--> 1st Baron",
+        "Beskydy --[mountain]--> Academy: Gymnázium",
+        "Located --[the]--> town Frýdlant"
     ]
 }
