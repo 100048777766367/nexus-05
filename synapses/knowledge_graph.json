@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "(142 km)",
-        "Tampines",
-        "School: Tampines",
-        "Three",
         "One: Three",
         "Romance:",
         "2008 Thai",
@@ -99,11 +95,13 @@
         "Beskydy",
         "Academy: Gymnázium",
         "Located",
-        "town Frýdlant"
+        "town Frýdlant",
+        "Ryan",
+        "Ryan Michael",
+        "Played",
+        "League Baseball"
     ],
     "edges": [
-        "Presents: --[the]--> Adventures",
-        "Soubré: --[soubré]--> city southwestern",
         "Sub-prefecture --[and]--> the seat",
         "Wilhelm --[zoepf:]--> Wilhelm Zoepf,",
         "Freer --[house:]--> Freer House",
@@ -251,6 +249,8 @@
         "Caulerpa --[cactoides:]--> Caulerpa cactoides",
         "Herbert --[austin,]--> 1st Baron",
         "Beskydy --[mountain]--> Academy: Gymnázium",
-        "Located --[the]--> town Frýdlant"
+        "Located --[the]--> town Frýdlant",
+        "Ryan --[schimpf:]--> Ryan Michael",
+        "Played --[major]--> League Baseball"
     ]
 }
