@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "2008 Thai",
-        "Charles",
         "MacMunn: Charles",
         "Baleares-class",
         "The Baleares",
@@ -99,10 +97,11 @@
         "Played",
         "League Baseball",
         "(loïc",
-        "song): \"29\""
+        "song): \"29\"",
+        "Cabinet",
+        "The cabinet"
     ],
     "edges": [
-        "Wilhelm --[zoepf:]--> Wilhelm Zoepf,",
         "Freer --[house:]--> Freer House",
         "Was --[built]--> about 1728",
         "Racecourse-class --[minesweeper:]--> The Racecourse-class",
@@ -251,6 +250,7 @@
         "Located --[the]--> town Frýdlant",
         "Ryan --[schimpf:]--> Ryan Michael",
         "Played --[major]--> League Baseball",
-        "(loïc --[nottet]--> song): \"29\""
+        "(loïc --[nottet]--> song): \"29\"",
+        "Cabinet --[thailand:]--> The cabinet"
     ]
 }
