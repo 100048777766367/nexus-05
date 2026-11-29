@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "One: Three",
-        "Romance:",
         "2008 Thai",
         "Charles",
         "MacMunn: Charles",
@@ -99,10 +97,11 @@
         "Ryan",
         "Ryan Michael",
         "Played",
-        "League Baseball"
+        "League Baseball",
+        "(loïc",
+        "song): \"29\""
     ],
     "edges": [
-        "Sub-prefecture --[and]--> the seat",
         "Wilhelm --[zoepf:]--> Wilhelm Zoepf,",
         "Freer --[house:]--> Freer House",
         "Was --[built]--> about 1728",
@@ -251,6 +250,7 @@
         "Beskydy --[mountain]--> Academy: Gymnázium",
         "Located --[the]--> town Frýdlant",
         "Ryan --[schimpf:]--> Ryan Michael",
-        "Played --[major]--> League Baseball"
+        "Played --[major]--> League Baseball",
+        "(loïc --[nottet]--> song): \"29\""
     ]
 }
