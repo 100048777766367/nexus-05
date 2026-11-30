@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "MacMunn: Charles",
-        "Baleares-class",
-        "The Baleares",
-        "were",
         "Victory",
         "(Dallas): The",
         "Andriy",
@@ -99,11 +95,13 @@
         "(loïc",
         "song): \"29\"",
         "Cabinet",
-        "The cabinet"
+        "The cabinet",
+        "Deinandra:",
+        "genus flowering",
+        "Such",
+        "not recogniz"
     ],
     "edges": [
-        "Freer --[house:]--> Freer House",
-        "Was --[built]--> about 1728",
         "Racecourse-class --[minesweeper:]--> The Racecourse-class",
         "They --[were]--> built",
         "Waddinxveen --[noord]--> railway station:",
@@ -251,6 +249,8 @@
         "Ryan --[schimpf:]--> Ryan Michael",
         "Played --[major]--> League Baseball",
         "(loïc --[nottet]--> song): \"29\"",
-        "Cabinet --[thailand:]--> The cabinet"
+        "Cabinet --[thailand:]--> The cabinet",
+        "Deinandra: --[deinandra]--> genus flowering",
+        "Such --[genus]--> not recogniz"
     ]
 }
