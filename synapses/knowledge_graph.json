@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Andriy",
-        "Andriy Mykolayovych",
-        "Was",
-        "Merited Artist",
         "(2001 film):",
         "European",
         "E30: European",
@@ -99,11 +95,13 @@
         "Such",
         "not recogniz",
         "25th",
-        "Wing: The"
+        "Wing: The",
+        "Joey",
+        "Joseph Pinto,",
+        "Reynolds'",
+        "care"
     ],
     "edges": [
-        "They --[were]--> built",
-        "Waddinxveen --[noord]--> railway station:",
         "The --[station]--> opened June",
         "Ted --[maher]--> (politician): Edmund",
         "Eastern --[spadefoot]--> toad: Eastern",
@@ -251,6 +249,8 @@
         "Cabinet --[thailand:]--> The cabinet",
         "Deinandra: --[deinandra]--> genus flowering",
         "Such --[genus]--> not recogniz",
-        "25th --[attack]--> Wing: The"
+        "25th --[attack]--> Wing: The",
+        "Joey --[reynolds:]--> Joseph Pinto,",
+        "Reynolds' --[broadcasting]--> care"
     ]
 }
