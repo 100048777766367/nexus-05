@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Victory",
-        "(Dallas): The",
         "Andriy",
         "Andriy Mykolayovych",
         "Was",
@@ -99,10 +97,11 @@
         "Deinandra:",
         "genus flowering",
         "Such",
-        "not recogniz"
+        "not recogniz",
+        "25th",
+        "Wing: The"
     ],
     "edges": [
-        "Racecourse-class --[minesweeper:]--> The Racecourse-class",
         "They --[were]--> built",
         "Waddinxveen --[noord]--> railway station:",
         "The --[station]--> opened June",
@@ -251,6 +250,7 @@
         "(loïc --[nottet]--> song): \"29\"",
         "Cabinet --[thailand:]--> The cabinet",
         "Deinandra: --[deinandra]--> genus flowering",
-        "Such --[genus]--> not recogniz"
+        "Such --[genus]--> not recogniz",
+        "25th --[attack]--> Wing: The"
     ]
 }
