@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Pterygoplichthys",
-        "Pterygoplichthys multiradiatus",
         "Wang",
         "Wang Chunbi",
         "She",
@@ -99,10 +97,11 @@
         "The Museum",
         "Miles",
         "Miles Aldridge",
-        "include Acid"
+        "include Acid",
+        "Akram",
+        "Akram Tawfik"
     ],
     "edges": [
-        "Hristijan --[mickoski:]--> Hristijan Mickoski",
         "Zinnia --[peruviana:]--> Zinnia peruviana,",
         "Native --[south]--> Amer",
         "Pachyprosopis --[plebeia:]--> Pachyprosopis plebeia,",
@@ -251,6 +250,7 @@
         "Its --[capital]--> the city",
         "Museum --[ixelles:]--> The Museum",
         "Miles --[aldridge:]--> Miles Aldridge",
-        "His --[monographs]--> include Acid"
+        "His --[monographs]--> include Acid",
+        "Akram --[tawfik:]--> Akram Tawfik"
     ]
 }
