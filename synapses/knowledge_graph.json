@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Je'Kel Reshard",
-        "Warpath",
         "Warpath 1951",
         "Batocera",
         "Batocera davidis",
@@ -99,10 +97,11 @@
         "Nehbandan",
         "Nehbandan County",
         "Its",
-        "the city"
+        "the city",
+        "Museum",
+        "The Museum"
     ],
     "edges": [
-        "Eastern --[spadefoot]--> toad: Eastern",
         "Echo --[heart:]--> Echo Heart",
         "Desert --[passage]--> (film): Desert",
         "Hristijan --[mickoski:]--> Hristijan Mickoski",
@@ -251,6 +250,7 @@
         "Joey --[reynolds:]--> Joseph Pinto,",
         "Reynolds' --[broadcasting]--> care",
         "Nehbandan --[county:]--> Nehbandan County",
-        "Its --[capital]--> the city"
+        "Its --[capital]--> the city",
+        "Museum --[ixelles:]--> The Museum"
     ]
 }
