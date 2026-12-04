@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Warpath 1951",
-        "Batocera",
-        "Batocera davidis",
         "Pterygoplichthys",
         "Pterygoplichthys multiradiatus",
         "Wang",
@@ -99,11 +96,12 @@
         "Its",
         "the city",
         "Museum",
-        "The Museum"
+        "The Museum",
+        "Miles",
+        "Miles Aldridge",
+        "include Acid"
     ],
     "edges": [
-        "Echo --[heart:]--> Echo Heart",
-        "Desert --[passage]--> (film): Desert",
         "Hristijan --[mickoski:]--> Hristijan Mickoski",
         "Zinnia --[peruviana:]--> Zinnia peruviana,",
         "Native --[south]--> Amer",
@@ -251,6 +249,8 @@
         "Reynolds' --[broadcasting]--> care",
         "Nehbandan --[county:]--> Nehbandan County",
         "Its --[capital]--> the city",
-        "Museum --[ixelles:]--> The Museum"
+        "Museum --[ixelles:]--> The Museum",
+        "Miles --[aldridge:]--> Miles Aldridge",
+        "His --[monographs]--> include Acid"
     ]
 }
