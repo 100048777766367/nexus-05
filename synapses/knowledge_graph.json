@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "She",
-        "among the",
         "Stanley",
         "Stanley Brereton",
         "His",
@@ -99,10 +97,11 @@
         "Akram",
         "Akram Tawfik",
         "Quispe",
-        "Quispe Sisa,"
+        "Quispe Sisa,",
+        "European",
+        "E502: 502"
     ],
     "edges": [
-        "Native --[south]--> Amer",
         "Pachyprosopis --[plebeia:]--> Pachyprosopis plebeia,",
         "Litochoro: --[litochoro]--> town and",
         "Joséphine --[fodor:]--> Geneviève Joséphine",
@@ -251,6 +250,7 @@
         "Miles --[aldridge:]--> Miles Aldridge",
         "His --[monographs]--> include Acid",
         "Akram --[tawfik:]--> Akram Tawfik",
-        "Quispe --[sisa:]--> Quispe Sisa,"
+        "Quispe --[sisa:]--> Quispe Sisa,",
+        "European --[route]--> E502: 502"
     ]
 }
