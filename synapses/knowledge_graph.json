@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Wang",
-        "Wang Chunbi",
         "She",
         "among the",
         "Stanley",
@@ -99,10 +97,11 @@
         "Miles Aldridge",
         "include Acid",
         "Akram",
-        "Akram Tawfik"
+        "Akram Tawfik",
+        "Quispe",
+        "Quispe Sisa,"
     ],
     "edges": [
-        "Zinnia --[peruviana:]--> Zinnia peruviana,",
         "Native --[south]--> Amer",
         "Pachyprosopis --[plebeia:]--> Pachyprosopis plebeia,",
         "Litochoro: --[litochoro]--> town and",
@@ -251,6 +250,7 @@
         "Museum --[ixelles:]--> The Museum",
         "Miles --[aldridge:]--> Miles Aldridge",
         "His --[monographs]--> include Acid",
-        "Akram --[tawfik:]--> Akram Tawfik"
+        "Akram --[tawfik:]--> Akram Tawfik",
+        "Quispe --[sisa:]--> Quispe Sisa,"
     ]
 }
