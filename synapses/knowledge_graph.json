@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Daingerfield",
-        "Park: Daingerfield",
-        "05140",
-        "state park",
         "Black",
         "Institute Geological",
         "(bhi)",
@@ -99,11 +95,13 @@
         "Nové",
         "nad Metují:",
         "Has",
-        "9,20"
+        "9,20",
+        "Margo",
+        "Margo Humphrey",
+        "She",
+        "Master Fine"
     ],
     "edges": [
-        "Joséphine --[fodor:]--> Geneviève Joséphine",
-        "Friend --[oscar:]--> Friend Oscar",
         "Rabbalshede: --[rabbalshede]--> locality situated",
         "The --[hillbilly]--> Bears: The",
         "Luther --[rice]--> College Seminary:",
@@ -251,6 +249,8 @@
         "Quispe --[sisa:]--> Quispe Sisa,",
         "European --[route]--> E502: 502",
         "Nové --[město]--> nad Metují:",
-        "Has --[about]--> 9,20"
+        "Has --[about]--> 9,20",
+        "Margo --[humphrey:]--> Margo Humphrey",
+        "She --[earned]--> Master Fine"
     ]
 }
