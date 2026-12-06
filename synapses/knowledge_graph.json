@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Black",
-        "Institute Geological",
-        "(bhi)",
         "corporation specializing",
         "Andrew",
         "Andrew Wessel",
@@ -99,11 +96,12 @@
         "Margo",
         "Margo Humphrey",
         "She",
-        "Master Fine"
+        "Master Fine",
+        "Caulfield:",
+        "Welsh stand-up",
+        "joint winner"
     ],
     "edges": [
-        "Rabbalshede: --[rabbalshede]--> locality situated",
-        "The --[hillbilly]--> Bears: The",
         "Luther --[rice]--> College Seminary:",
         "Through --[the]--> college and",
         "Via --[c7:]--> The VIA",
@@ -251,6 +249,8 @@
         "Nové --[město]--> nad Metují:",
         "Has --[about]--> 9,20",
         "Margo --[humphrey:]--> Margo Humphrey",
-        "She --[earned]--> Master Fine"
+        "She --[earned]--> Master Fine",
+        "Caulfield: --[caulfield]--> Welsh stand-up",
+        "She --[was]--> joint winner"
     ]
 }
