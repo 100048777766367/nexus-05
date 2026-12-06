@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Stanley",
-        "Stanley Brereton",
-        "His",
-        "novel before",
         "Daingerfield",
         "Park: Daingerfield",
         "05140",
@@ -99,11 +95,13 @@
         "Quispe",
         "Quispe Sisa,",
         "European",
-        "E502: 502"
+        "E502: 502",
+        "Nové",
+        "nad Metují:",
+        "Has",
+        "9,20"
     ],
     "edges": [
-        "Pachyprosopis --[plebeia:]--> Pachyprosopis plebeia,",
-        "Litochoro: --[litochoro]--> town and",
         "Joséphine --[fodor:]--> Geneviève Joséphine",
         "Friend --[oscar:]--> Friend Oscar",
         "Rabbalshede: --[rabbalshede]--> locality situated",
@@ -251,6 +249,8 @@
         "His --[monographs]--> include Acid",
         "Akram --[tawfik:]--> Akram Tawfik",
         "Quispe --[sisa:]--> Quispe Sisa,",
-        "European --[route]--> E502: 502"
+        "European --[route]--> E502: 502",
+        "Nové --[město]--> nad Metují:",
+        "Has --[about]--> 9,20"
     ]
 }
