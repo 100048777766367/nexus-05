@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "corporation specializing",
-        "Andrew",
         "Andrew Wessel",
         "April",
         "1987, Six",
@@ -99,10 +97,11 @@
         "Master Fine",
         "Caulfield:",
         "Welsh stand-up",
-        "joint winner"
+        "joint winner",
+        "Esteiro",
+        "The Esteiro"
     ],
     "edges": [
-        "Luther --[rice]--> College Seminary:",
         "Through --[the]--> college and",
         "Via --[c7:]--> The VIA",
         "Summer --[uptown:]--> \"Summer Uptown\"",
@@ -251,6 +250,7 @@
         "Margo --[humphrey:]--> Margo Humphrey",
         "She --[earned]--> Master Fine",
         "Caulfield: --[caulfield]--> Welsh stand-up",
-        "She --[was]--> joint winner"
+        "She --[was]--> joint winner",
+        "Esteiro --[lighthouse:]--> The Esteiro"
     ]
 }
