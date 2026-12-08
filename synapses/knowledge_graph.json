@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Andrew Wessel",
-        "April",
         "1987, Six",
         "Mrinal",
         "Mrinal Hazarika",
@@ -99,10 +97,11 @@
         "Welsh stand-up",
         "joint winner",
         "Esteiro",
-        "The Esteiro"
+        "The Esteiro",
+        "Sir",
+        "Shaw-Stewart, 8th"
     ],
     "edges": [
-        "Through --[the]--> college and",
         "Via --[c7:]--> The VIA",
         "Summer --[uptown:]--> \"Summer Uptown\"",
         "Gimpo --[international]--> Airport: Gimpo",
@@ -251,6 +250,7 @@
         "She --[earned]--> Master Fine",
         "Caulfield: --[caulfield]--> Welsh stand-up",
         "She --[was]--> joint winner",
-        "Esteiro --[lighthouse:]--> The Esteiro"
+        "Esteiro --[lighthouse:]--> The Esteiro",
+        "Sir --[hugh]--> Shaw-Stewart, 8th"
     ]
 }
