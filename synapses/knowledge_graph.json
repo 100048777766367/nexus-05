@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "1987, Six",
-        "Mrinal",
         "Mrinal Hazarika",
         "Just",
         "\"Just Communication\"",
@@ -99,10 +97,11 @@
         "Esteiro",
         "The Esteiro",
         "Sir",
-        "Shaw-Stewart, 8th"
+        "Shaw-Stewart, 8th",
+        "Exoneura",
+        "Exoneura clarissima,"
     ],
     "edges": [
-        "Via --[c7:]--> The VIA",
         "Summer --[uptown:]--> \"Summer Uptown\"",
         "Gimpo --[international]--> Airport: Gimpo",
         "Meridian --[and]--> Bigbee Railroad:",
@@ -251,6 +250,7 @@
         "Caulfield: --[caulfield]--> Welsh stand-up",
         "She --[was]--> joint winner",
         "Esteiro --[lighthouse:]--> The Esteiro",
-        "Sir --[hugh]--> Shaw-Stewart, 8th"
+        "Sir --[hugh]--> Shaw-Stewart, 8th",
+        "Exoneura --[clarissima:]--> Exoneura clarissima,"
     ]
 }
