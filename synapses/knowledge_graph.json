@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "\"Just Communication\"",
-        "Pockley:",
         "small village",
         "About",
         "north-east Helmsley",
@@ -99,10 +97,11 @@
         "Exoneura",
         "Exoneura clarissima,",
         "Northern",
-        "wren: The"
+        "wren: The",
+        "Bedford",
+        "station: Bedford"
     ],
     "edges": [
-        "Gimpo --[international]--> Airport: Gimpo",
         "Meridian --[and]--> Bigbee Railroad:",
         "People's --[liberation]--> Army (Myanmar):",
         "Yusuf --[dadoo:]--> Yusuf Mohamed",
@@ -251,6 +250,7 @@
         "Esteiro --[lighthouse:]--> The Esteiro",
         "Sir --[hugh]--> Shaw-Stewart, 8th",
         "Exoneura --[clarissima:]--> Exoneura clarissima,",
-        "Northern --[chestnut-breasted]--> wren: The"
+        "Northern --[chestnut-breasted]--> wren: The",
+        "Bedford --[hills]--> station: Bedford"
     ]
 }
