@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mrinal Hazarika",
-        "Just",
         "\"Just Communication\"",
         "Pockley:",
         "small village",
@@ -99,10 +97,11 @@
         "Sir",
         "Shaw-Stewart, 8th",
         "Exoneura",
-        "Exoneura clarissima,"
+        "Exoneura clarissima,",
+        "Northern",
+        "wren: The"
     ],
     "edges": [
-        "Summer --[uptown:]--> \"Summer Uptown\"",
         "Gimpo --[international]--> Airport: Gimpo",
         "Meridian --[and]--> Bigbee Railroad:",
         "People's --[liberation]--> Army (Myanmar):",
@@ -251,6 +250,7 @@
         "She --[was]--> joint winner",
         "Esteiro --[lighthouse:]--> The Esteiro",
         "Sir --[hugh]--> Shaw-Stewart, 8th",
-        "Exoneura --[clarissima:]--> Exoneura clarissima,"
+        "Exoneura --[clarissima:]--> Exoneura clarissima,",
+        "Northern --[chestnut-breasted]--> wren: The"
     ]
 }
