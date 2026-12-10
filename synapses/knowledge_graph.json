@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "small village",
-        "About",
         "north-east Helmsley",
         "Favipiravir:",
         "sold under",
@@ -99,10 +97,11 @@
         "Northern",
         "wren: The",
         "Bedford",
-        "station: Bedford"
+        "station: Bedford",
+        "Risa",
+        "Ana Theresia"
     ],
     "edges": [
-        "Meridian --[and]--> Bigbee Railroad:",
         "People's --[liberation]--> Army (Myanmar):",
         "Yusuf --[dadoo:]--> Yusuf Mohamed",
         "During --[his]--> life, was",
@@ -251,6 +250,7 @@
         "Sir --[hugh]--> Shaw-Stewart, 8th",
         "Exoneura --[clarissima:]--> Exoneura clarissima,",
         "Northern --[chestnut-breasted]--> wren: The",
-        "Bedford --[hills]--> station: Bedford"
+        "Bedford --[hills]--> station: Bedford",
+        "Risa --[hontiveros:]--> Ana Theresia"
     ]
 }
