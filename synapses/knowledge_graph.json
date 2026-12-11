@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "north-east Helmsley",
-        "Favipiravir:",
         "sold under",
         "128th",
         "Assault Brigade:",
@@ -99,10 +97,11 @@
         "Bedford",
         "station: Bedford",
         "Risa",
-        "Ana Theresia"
+        "Ana Theresia",
+        "Socialist",
+        "(Mexico): Socialist"
     ],
     "edges": [
-        "People's --[liberation]--> Army (Myanmar):",
         "Yusuf --[dadoo:]--> Yusuf Mohamed",
         "During --[his]--> life, was",
         "Denny --[jones:]--> Denzil Eugene",
@@ -251,6 +250,7 @@
         "Exoneura --[clarissima:]--> Exoneura clarissima,",
         "Northern --[chestnut-breasted]--> wren: The",
         "Bedford --[hills]--> station: Bedford",
-        "Risa --[hontiveros:]--> Ana Theresia"
+        "Risa --[hontiveros:]--> Ana Theresia",
+        "Socialist --[convergence]--> (Mexico): Socialist"
     ]
 }
