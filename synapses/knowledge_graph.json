@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Assault Brigade:",
-        "Cord",
         "Cord William",
         "Slađana",
         "Slađana Bulatović",
@@ -99,10 +97,11 @@
         "Socialist",
         "(Mexico): Socialist",
         "Tom",
-        "(wrestler): Thomas"
+        "(wrestler): Thomas",
+        "Tamworth",
+        "station, New"
     ],
     "edges": [
-        "During --[his]--> life, was",
         "Denny --[jones:]--> Denzil Eugene",
         "Jones --[remembered]--> 13-term member",
         "Idola --[saint-jean:]--> Idola Saint-Jean",
@@ -251,6 +250,7 @@
         "Bedford --[hills]--> station: Bedford",
         "Risa --[hontiveros:]--> Ana Theresia",
         "Socialist --[convergence]--> (Mexico): Socialist",
-        "Tom --[drake]--> (wrestler): Thomas"
+        "Tom --[drake]--> (wrestler): Thomas",
+        "Tamworth --[railway]--> station, New"
     ]
 }
