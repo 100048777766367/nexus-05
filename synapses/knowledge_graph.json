@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cord William",
-        "Slađana",
         "Slađana Bulatović",
         "2016",
         "Judo Championships:",
@@ -99,10 +97,11 @@
         "Tom",
         "(wrestler): Thomas",
         "Tamworth",
-        "station, New"
+        "station, New",
+        "Oise's",
+        "constituency: The"
     ],
     "edges": [
-        "Denny --[jones:]--> Denzil Eugene",
         "Jones --[remembered]--> 13-term member",
         "Idola --[saint-jean:]--> Idola Saint-Jean",
         "She --[devoted]--> her life",
@@ -251,6 +250,7 @@
         "Risa --[hontiveros:]--> Ana Theresia",
         "Socialist --[convergence]--> (Mexico): Socialist",
         "Tom --[drake]--> (wrestler): Thomas",
-        "Tamworth --[railway]--> station, New"
+        "Tamworth --[railway]--> station, New",
+        "Oise's --[1st]--> constituency: The"
     ]
 }
