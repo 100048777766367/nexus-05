@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Slađana Bulatović",
-        "2016",
         "Judo Championships:",
         "Dick",
         "Richard O'Neal",
@@ -99,10 +97,11 @@
         "Tamworth",
         "station, New",
         "Oise's",
-        "constituency: The"
+        "constituency: The",
+        "Newton",
+        "Newton McFaul"
     ],
     "edges": [
-        "Jones --[remembered]--> 13-term member",
         "Idola --[saint-jean:]--> Idola Saint-Jean",
         "She --[devoted]--> her life",
         "Nexus-05: --[trạm]--> biến hình",
@@ -251,6 +250,7 @@
         "Socialist --[convergence]--> (Mexico): Socialist",
         "Tom --[drake]--> (wrestler): Thomas",
         "Tamworth --[railway]--> station, New",
-        "Oise's --[1st]--> constituency: The"
+        "Oise's --[1st]--> constituency: The",
+        "Newton --[mactavish:]--> Newton McFaul"
     ]
 }
