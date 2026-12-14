@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Judo Championships:",
-        "Dick",
-        "Richard O'Neal",
-        "college player",
         "Robert",
         "3rd Baron",
         "New",
@@ -99,11 +95,13 @@
         "Oise's",
         "constituency: The",
         "Newton",
-        "Newton McFaul"
+        "Newton McFaul",
+        "What",
+        "Night Knows:",
+        "The",
+        "York Times"
     ],
     "edges": [
-        "Idola --[saint-jean:]--> Idola Saint-Jean",
-        "She --[devoted]--> her life",
         "Nexus-05: --[trạm]--> biến hình",
         "Tender --[hooks:]--> Tender Hooks",
         "Elmina --[java]--> Museum: The",
@@ -251,6 +249,8 @@
         "Tom --[drake]--> (wrestler): Thomas",
         "Tamworth --[railway]--> station, New",
         "Oise's --[1st]--> constituency: The",
-        "Newton --[mactavish:]--> Newton McFaul"
+        "Newton --[mactavish:]--> Newton McFaul",
+        "What --[the]--> Night Knows:",
+        "The --[new]--> York Times"
     ]
 }
