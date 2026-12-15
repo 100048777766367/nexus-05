@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Robert",
-        "3rd Baron",
         "New",
         "State Route",
         "Km)",
@@ -99,10 +97,11 @@
         "What",
         "Night Knows:",
         "The",
-        "York Times"
+        "York Times",
+        "Dêrong",
+        "Dêrong County"
     ],
     "edges": [
-        "Nexus-05: --[trạm]--> biến hình",
         "Tender --[hooks:]--> Tender Hooks",
         "Elmina --[java]--> Museum: The",
         "West --[coast]--> Eagles (AFL",
@@ -251,6 +250,7 @@
         "Oise's --[1st]--> constituency: The",
         "Newton --[mactavish:]--> Newton McFaul",
         "What --[the]--> Night Knows:",
-        "The --[new]--> York Times"
+        "The --[new]--> York Times",
+        "Dêrong --[county:]--> Dêrong County"
     ]
 }
