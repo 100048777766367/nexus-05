@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "New",
-        "State Route",
         "Km)",
         "state highway",
         "Hjorthagen:",
@@ -99,10 +97,11 @@
         "The",
         "York Times",
         "Dêrong",
-        "Dêrong County"
+        "Dêrong County",
+        "Henham",
+        "Henham Park"
     ],
     "edges": [
-        "Tender --[hooks:]--> Tender Hooks",
         "Elmina --[java]--> Museum: The",
         "West --[coast]--> Eagles (AFL",
         "Strength --[survive:]--> Strength Survive",
@@ -251,6 +250,7 @@
         "Newton --[mactavish:]--> Newton McFaul",
         "What --[the]--> Night Knows:",
         "The --[new]--> York Times",
-        "Dêrong --[county:]--> Dêrong County"
+        "Dêrong --[county:]--> Dêrong County",
+        "Henham --[park:]--> Henham Park"
     ]
 }
