@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Km)",
-        "state highway",
         "Hjorthagen:",
         "district the",
         "Eliot",
@@ -99,10 +97,11 @@
         "Dêrong",
         "Dêrong County",
         "Henham",
-        "Henham Park"
+        "Henham Park",
+        "Jay",
+        "(footballer, born"
     ],
     "edges": [
-        "Elmina --[java]--> Museum: The",
         "West --[coast]--> Eagles (AFL",
         "Strength --[survive:]--> Strength Survive",
         "Was --[released]--> January 31,",
@@ -251,6 +250,7 @@
         "What --[the]--> Night Knows:",
         "The --[new]--> York Times",
         "Dêrong --[county:]--> Dêrong County",
-        "Henham --[park:]--> Henham Park"
+        "Henham --[park:]--> Henham Park",
+        "Jay --[smith]--> (footballer, born"
     ]
 }
