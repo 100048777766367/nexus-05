@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Zhangixalus",
-        "Zhangixalus viridis",
-        "Endemic",
         "Ryukyu Islands,",
         "Nabaneeta",
         "Sen: Nabaneeta",
@@ -99,11 +96,12 @@
         "Zbigniew",
         "Zbigniew Zieliński",
         "Barasaurus:",
-        "extinct genus"
+        "extinct genus",
+        "Léon",
+        "Léon Bruxelles",
+        "French ind"
     ],
     "edges": [
-        "Was --[released]--> January 31,",
-        "Libreoffice --[calc:]--> LibreOffice Calc",
         "Fort --[heath]--> radar station:",
         "Vekhi: --[vekhi]--> collection seven",
         "Was --[distributed]--> five editions",
@@ -251,6 +249,8 @@
         "Henham --[park:]--> Henham Park",
         "Jay --[smith]--> (footballer, born",
         "Zbigniew --[zieliński:]--> Zbigniew Zieliński",
-        "Barasaurus: --[barasaurus]--> extinct genus"
+        "Barasaurus: --[barasaurus]--> extinct genus",
+        "Léon --[bruxelles:]--> Léon Bruxelles",
+        "Léon --[bruxelles]--> French ind"
     ]
 }
