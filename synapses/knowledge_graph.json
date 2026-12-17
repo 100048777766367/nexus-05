@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Eliot",
-        "Bridge: The",
         "Zhangixalus",
         "Zhangixalus viridis",
         "Endemic",
@@ -99,10 +97,11 @@
         "Jay",
         "(footballer, born",
         "Zbigniew",
-        "Zbigniew Zieliński"
+        "Zbigniew Zieliński",
+        "Barasaurus:",
+        "extinct genus"
     ],
     "edges": [
-        "Strength --[survive:]--> Strength Survive",
         "Was --[released]--> January 31,",
         "Libreoffice --[calc:]--> LibreOffice Calc",
         "Fort --[heath]--> radar station:",
@@ -251,6 +250,7 @@
         "Dêrong --[county:]--> Dêrong County",
         "Henham --[park:]--> Henham Park",
         "Jay --[smith]--> (footballer, born",
-        "Zbigniew --[zieliński:]--> Zbigniew Zieliński"
+        "Zbigniew --[zieliński:]--> Zbigniew Zieliński",
+        "Barasaurus: --[barasaurus]--> extinct genus"
     ]
 }
