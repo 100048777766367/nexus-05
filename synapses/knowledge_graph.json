@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hjorthagen:",
-        "district the",
         "Eliot",
         "Bridge: The",
         "Zhangixalus",
@@ -99,10 +97,11 @@
         "Henham",
         "Henham Park",
         "Jay",
-        "(footballer, born"
+        "(footballer, born",
+        "Zbigniew",
+        "Zbigniew Zieliński"
     ],
     "edges": [
-        "West --[coast]--> Eagles (AFL",
         "Strength --[survive:]--> Strength Survive",
         "Was --[released]--> January 31,",
         "Libreoffice --[calc:]--> LibreOffice Calc",
@@ -251,6 +250,7 @@
         "The --[new]--> York Times",
         "Dêrong --[county:]--> Dêrong County",
         "Henham --[park:]--> Henham Park",
-        "Jay --[smith]--> (footballer, born"
+        "Jay --[smith]--> (footballer, born",
+        "Zbigniew --[zieliński:]--> Zbigniew Zieliński"
     ]
 }
