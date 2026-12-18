@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "After",
-        "arts and",
         "Samastipur–muzaffarpur",
         "The Samastipur–Muzaffarpur",
         "Caulerpa",
@@ -99,10 +97,11 @@
         "French ind",
         "Sierakowice,",
         "Voivodeship: Sierakowice",
-        "the gmina"
+        "the gmina",
+        "Sant'ippolito",
+        "Sant'Ippolito: Sant’Ippolito"
     ],
     "edges": [
-        "Was --[distributed]--> five editions",
         "Liu --[mingchuan:]--> Liu Mingchuan,",
         "Ingrid --[goude:]--> Ingrid Goude",
         "She --[became]--> actress B-movie",
@@ -251,6 +250,7 @@
         "Léon --[bruxelles:]--> Léon Bruxelles",
         "Léon --[bruxelles]--> French ind",
         "Sierakowice, --[pomeranian]--> Voivodeship: Sierakowice",
-        "The --[seat]--> the gmina"
+        "The --[seat]--> the gmina",
+        "Sant'ippolito --[cassiano]--> Sant'Ippolito: Sant’Ippolito"
     ]
 }
