@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Samastipur–muzaffarpur",
-        "The Samastipur–Muzaffarpur",
         "Caulerpa",
         "Caulerpa cactoides",
         "Herbert",
@@ -99,10 +97,11 @@
         "Voivodeship: Sierakowice",
         "the gmina",
         "Sant'ippolito",
-        "Sant'Ippolito: Sant’Ippolito"
+        "Sant'Ippolito: Sant’Ippolito",
+        "Rutan",
+        "The Rutan"
     ],
     "edges": [
-        "Liu --[mingchuan:]--> Liu Mingchuan,",
         "Ingrid --[goude:]--> Ingrid Goude",
         "She --[became]--> actress B-movie",
         "The --[prisoner]--> Second Avenue:",
@@ -251,6 +250,7 @@
         "Léon --[bruxelles]--> French ind",
         "Sierakowice, --[pomeranian]--> Voivodeship: Sierakowice",
         "The --[seat]--> the gmina",
-        "Sant'ippolito --[cassiano]--> Sant'Ippolito: Sant’Ippolito"
+        "Sant'ippolito --[cassiano]--> Sant'Ippolito: Sant’Ippolito",
+        "Rutan --[farm:]--> The Rutan"
     ]
 }
