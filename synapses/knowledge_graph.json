@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Ryukyu Islands,",
-        "Nabaneeta",
-        "Sen: Nabaneeta",
         "After",
         "arts and",
         "Samastipur–muzaffarpur",
@@ -99,11 +96,12 @@
         "extinct genus",
         "Léon",
         "Léon Bruxelles",
-        "French ind"
+        "French ind",
+        "Sierakowice,",
+        "Voivodeship: Sierakowice",
+        "the gmina"
     ],
     "edges": [
-        "Fort --[heath]--> radar station:",
-        "Vekhi: --[vekhi]--> collection seven",
         "Was --[distributed]--> five editions",
         "Liu --[mingchuan:]--> Liu Mingchuan,",
         "Ingrid --[goude:]--> Ingrid Goude",
@@ -251,6 +249,8 @@
         "Zbigniew --[zieliński:]--> Zbigniew Zieliński",
         "Barasaurus: --[barasaurus]--> extinct genus",
         "Léon --[bruxelles:]--> Léon Bruxelles",
-        "Léon --[bruxelles]--> French ind"
+        "Léon --[bruxelles]--> French ind",
+        "Sierakowice, --[pomeranian]--> Voivodeship: Sierakowice",
+        "The --[seat]--> the gmina"
     ]
 }
