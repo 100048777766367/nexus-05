@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Caulerpa",
-        "Caulerpa cactoides",
-        "Herbert",
         "1st Baron",
         "Nexus-05:",
         "biến hình",
@@ -99,11 +96,12 @@
         "Sant'ippolito",
         "Sant'Ippolito: Sant’Ippolito",
         "Rutan",
-        "The Rutan"
+        "The Rutan",
+        "Rabia",
+        "Rabia Chaudry",
+        "friend Adnan"
     ],
     "edges": [
-        "Ingrid --[goude:]--> Ingrid Goude",
-        "She --[became]--> actress B-movie",
         "The --[prisoner]--> Second Avenue:",
         "Aileen --[gunther:]--> Aileen",
         "Gunther --[american]--> politician",
@@ -251,6 +249,8 @@
         "Sierakowice, --[pomeranian]--> Voivodeship: Sierakowice",
         "The --[seat]--> the gmina",
         "Sant'ippolito --[cassiano]--> Sant'Ippolito: Sant’Ippolito",
-        "Rutan --[farm:]--> The Rutan"
+        "Rutan --[farm:]--> The Rutan",
+        "Rabia --[chaudry:]--> Rabia Chaudry",
+        "She --[family]--> friend Adnan"
     ]
 }
