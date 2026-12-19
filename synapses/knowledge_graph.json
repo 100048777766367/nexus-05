@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "1st Baron",
-        "Nexus-05:",
         "biến hình",
         "Beskydy",
         "Academy: Gymnázium",
@@ -99,10 +97,11 @@
         "The Rutan",
         "Rabia",
         "Rabia Chaudry",
-        "friend Adnan"
+        "friend Adnan",
+        "Pstrążna:",
+        "village the"
     ],
     "edges": [
-        "The --[prisoner]--> Second Avenue:",
         "Aileen --[gunther:]--> Aileen",
         "Gunther --[american]--> politician",
         "She --[was]--> Democratic member",
@@ -251,6 +250,7 @@
         "Sant'ippolito --[cassiano]--> Sant'Ippolito: Sant’Ippolito",
         "Rutan --[farm:]--> The Rutan",
         "Rabia --[chaudry:]--> Rabia Chaudry",
-        "She --[family]--> friend Adnan"
+        "She --[family]--> friend Adnan",
+        "Pstrążna: --[pstrążna]--> village the"
     ]
 }
