@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "biến hình",
-        "Beskydy",
         "Academy: Gymnázium",
         "Located",
         "town Frýdlant",
@@ -99,10 +97,11 @@
         "Rabia Chaudry",
         "friend Adnan",
         "Pstrążna:",
-        "village the"
+        "village the",
+        "Him",
+        "Him 1930"
     ],
     "edges": [
-        "Aileen --[gunther:]--> Aileen",
         "Gunther --[american]--> politician",
         "She --[was]--> Democratic member",
         "Blephariceridae: --[the]--> Blephariceridae, commonly",
@@ -251,6 +250,7 @@
         "Rutan --[farm:]--> The Rutan",
         "Rabia --[chaudry:]--> Rabia Chaudry",
         "She --[family]--> friend Adnan",
-        "Pstrążna: --[pstrążna]--> village the"
+        "Pstrążna: --[pstrążna]--> village the",
+        "Him --[me:]--> Him 1930"
     ]
 }
