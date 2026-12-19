@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Academy: Gymnázium",
-        "Located",
         "town Frýdlant",
         "Ryan",
         "Ryan Michael",
@@ -99,10 +97,11 @@
         "Pstrążna:",
         "village the",
         "Him",
-        "Him 1930"
+        "Him 1930",
+        "Coulure:",
+        "viticultural hazard"
     ],
     "edges": [
-        "Gunther --[american]--> politician",
         "She --[was]--> Democratic member",
         "Blephariceridae: --[the]--> Blephariceridae, commonly",
         "The --[adults]--> rese",
@@ -251,6 +250,7 @@
         "Rabia --[chaudry:]--> Rabia Chaudry",
         "She --[family]--> friend Adnan",
         "Pstrążna: --[pstrążna]--> village the",
-        "Him --[me:]--> Him 1930"
+        "Him --[me:]--> Him 1930",
+        "Coulure: --[coulure]--> viticultural hazard"
     ]
 }
