@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ryan Michael",
-        "Played",
-        "League Baseball",
-        "(loïc",
         "song): \"29\"",
         "Cabinet",
         "The cabinet",
@@ -99,11 +95,13 @@
         "Coulure:",
         "viticultural hazard",
         "Eubanks",
-        "United States"
+        "United States",
+        "Manjapai:",
+        "2014 Indian",
+        "Ragavan",
+        "debut"
     ],
     "edges": [
-        "Blephariceridae: --[the]--> Blephariceridae, commonly",
-        "The --[adults]--> rese",
         "Ngc --[150:]--> NGC 150",
         "About --[million]--> light years",
         "Big --[maria]--> Mountains: The",
@@ -251,6 +249,8 @@
         "Pstrążna: --[pstrążna]--> village the",
         "Him --[me:]--> Him 1930",
         "Coulure: --[coulure]--> viticultural hazard",
-        "Eubanks --[was]--> United States"
+        "Eubanks --[was]--> United States",
+        "Manjapai: --[manjapai]--> 2014 Indian",
+        "Ragavan --[his]--> debut"
     ]
 }
