@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "town Frýdlant",
-        "Ryan",
         "Ryan Michael",
         "Played",
         "League Baseball",
@@ -99,10 +97,11 @@
         "Him",
         "Him 1930",
         "Coulure:",
-        "viticultural hazard"
+        "viticultural hazard",
+        "Eubanks",
+        "United States"
     ],
     "edges": [
-        "She --[was]--> Democratic member",
         "Blephariceridae: --[the]--> Blephariceridae, commonly",
         "The --[adults]--> rese",
         "Ngc --[150:]--> NGC 150",
@@ -251,6 +250,7 @@
         "She --[family]--> friend Adnan",
         "Pstrążna: --[pstrążna]--> village the",
         "Him --[me:]--> Him 1930",
-        "Coulure: --[coulure]--> viticultural hazard"
+        "Coulure: --[coulure]--> viticultural hazard",
+        "Eubanks --[was]--> United States"
     ]
 }
