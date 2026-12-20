@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Deinandra:",
-        "genus flowering",
         "Such",
         "not recogniz",
         "25th",
@@ -99,10 +97,11 @@
         "debut",
         "Galoot: The",
         "Directed",
-        "Bain the"
+        "Bain the",
+        "Pania:",
+        "often styled"
     ],
     "edges": [
-        "Big --[maria]--> Mountains: The",
         "State --[california,]--> near the",
         "Louis–style --[pizza]--> type pizza",
         "Louis, --[missouri,]--> United States,",
@@ -251,6 +250,7 @@
         "Manjapai: --[manjapai]--> 2014 Indian",
         "Ragavan --[his]--> debut",
         "The --[ramblin']--> Galoot: The",
-        "Directed --[fred]--> Bain the"
+        "Directed --[fred]--> Bain the",
+        "Pania: --[pania,]--> often styled"
     ]
 }
