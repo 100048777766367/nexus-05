@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "song): \"29\"",
-        "Cabinet",
-        "The cabinet",
         "Deinandra:",
         "genus flowering",
         "Such",
@@ -99,11 +96,12 @@
         "Manjapai:",
         "2014 Indian",
         "Ragavan",
-        "debut"
+        "debut",
+        "Galoot: The",
+        "Directed",
+        "Bain the"
     ],
     "edges": [
-        "Ngc --[150:]--> NGC 150",
-        "About --[million]--> light years",
         "Big --[maria]--> Mountains: The",
         "State --[california,]--> near the",
         "Louis–style --[pizza]--> type pizza",
@@ -251,6 +249,8 @@
         "Coulure: --[coulure]--> viticultural hazard",
         "Eubanks --[was]--> United States",
         "Manjapai: --[manjapai]--> 2014 Indian",
-        "Ragavan --[his]--> debut"
+        "Ragavan --[his]--> debut",
+        "The --[ramblin']--> Galoot: The",
+        "Directed --[fred]--> Bain the"
     ]
 }
