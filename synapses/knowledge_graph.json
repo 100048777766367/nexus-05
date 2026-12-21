@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Such",
-        "not recogniz",
-        "25th",
-        "Wing: The",
-        "Joey",
         "Joseph Pinto,",
         "Reynolds'",
         "care",
@@ -99,12 +94,14 @@
         "Directed",
         "Bain the",
         "Pania:",
-        "often styled"
+        "often styled",
+        "Manchester",
+        "New Jersey:",
+        "State",
+        "Jersey",
+        "noted for"
     ],
     "edges": [
-        "State --[california,]--> near the",
-        "Louis–style --[pizza]--> type pizza",
-        "Louis, --[missouri,]--> United States,",
         "The --[pizza]--> has",
         "Chase: --[major]--> General Levi",
         "Chase --[was]--> American fighter",
@@ -251,6 +248,9 @@
         "Ragavan --[his]--> debut",
         "The --[ramblin']--> Galoot: The",
         "Directed --[fred]--> Bain the",
-        "Pania: --[pania,]--> often styled"
+        "Pania: --[pania,]--> often styled",
+        "Manchester --[township,]--> New Jersey:",
+        "State --[new]--> Jersey",
+        "The --[township]--> noted for"
     ]
 }
