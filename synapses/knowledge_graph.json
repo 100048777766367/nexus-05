@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Joseph Pinto,",
-        "Reynolds'",
         "care",
         "Nehbandan",
         "Nehbandan County",
@@ -99,10 +97,11 @@
         "New Jersey:",
         "State",
         "Jersey",
-        "noted for"
+        "noted for",
+        "Chicken",
+        "Chicken Marengo"
     ],
     "edges": [
-        "The --[pizza]--> has",
         "Chase: --[major]--> General Levi",
         "Chase --[was]--> American fighter",
         "Chase --[served]--> for",
@@ -251,6 +250,7 @@
         "Pania: --[pania,]--> often styled",
         "Manchester --[township,]--> New Jersey:",
         "State --[new]--> Jersey",
-        "The --[township]--> noted for"
+        "The --[township]--> noted for",
+        "Chicken --[marengo:]--> Chicken Marengo"
     ]
 }
