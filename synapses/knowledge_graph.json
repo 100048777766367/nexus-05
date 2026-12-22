@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "care",
-        "Nehbandan",
         "Nehbandan County",
         "Its",
         "the city",
@@ -99,10 +97,11 @@
         "Jersey",
         "noted for",
         "Chicken",
-        "Chicken Marengo"
+        "Chicken Marengo",
+        "Mission",
+        "March 2019,"
     ],
     "edges": [
-        "Chase: --[major]--> General Levi",
         "Chase --[was]--> American fighter",
         "Chase --[served]--> for",
         "John --[frederick]--> Zimmerman",
@@ -251,6 +250,7 @@
         "Manchester --[township,]--> New Jersey:",
         "State --[new]--> Jersey",
         "The --[township]--> noted for",
-        "Chicken --[marengo:]--> Chicken Marengo"
+        "Chicken --[marengo:]--> Chicken Marengo",
+        "Mission --[shakti:]--> March 2019,"
     ]
 }
