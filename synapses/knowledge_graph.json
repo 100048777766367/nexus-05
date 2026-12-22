@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Museum",
-        "The Museum",
-        "Miles",
-        "Miles Aldridge",
         "include Acid",
         "Akram",
         "Akram Tawfik",
@@ -99,11 +95,13 @@
         "March 2019,",
         "Zoetermeer",
         "railway station:",
-        "was opened"
+        "was opened",
+        "Tamaki,",
+        "Tamaki town",
+        "July",
+        "the town"
     ],
     "edges": [
-        "John --[frederick]--> Zimmerman",
-        "(1843–1925) --[was]--> American theater",
         "Was --[one]--> the members",
         "Allotinus --[fabius:]--> Allotinus fabius,",
         "Love, --[cheat]--> Steal: Love,",
@@ -251,6 +249,8 @@
         "Chicken --[marengo:]--> Chicken Marengo",
         "Mission --[shakti:]--> March 2019,",
         "Zoetermeer --[oost]--> railway station:",
-        "The --[station]--> was opened"
+        "The --[station]--> was opened",
+        "Tamaki, --[mie:]--> Tamaki town",
+        "July --[2021,]--> the town"
     ]
 }
