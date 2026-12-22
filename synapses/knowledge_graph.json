@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Nehbandan County",
-        "Its",
-        "the city",
         "Museum",
         "The Museum",
         "Miles",
@@ -99,11 +96,12 @@
         "Chicken",
         "Chicken Marengo",
         "Mission",
-        "March 2019,"
+        "March 2019,",
+        "Zoetermeer",
+        "railway station:",
+        "was opened"
     ],
     "edges": [
-        "Chase --[was]--> American fighter",
-        "Chase --[served]--> for",
         "John --[frederick]--> Zimmerman",
         "(1843–1925) --[was]--> American theater",
         "Was --[one]--> the members",
@@ -251,6 +249,8 @@
         "State --[new]--> Jersey",
         "The --[township]--> noted for",
         "Chicken --[marengo:]--> Chicken Marengo",
-        "Mission --[shakti:]--> March 2019,"
+        "Mission --[shakti:]--> March 2019,",
+        "Zoetermeer --[oost]--> railway station:",
+        "The --[station]--> was opened"
     ]
 }
