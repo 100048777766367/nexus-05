@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "include Acid",
-        "Akram",
         "Akram Tawfik",
         "Quispe",
         "Quispe Sisa,",
@@ -99,10 +97,11 @@
         "Tamaki,",
         "Tamaki town",
         "July",
-        "the town"
+        "the town",
+        "Tachikawa-minami",
+        "Tachikawa-Minami Station"
     ],
     "edges": [
-        "Was --[one]--> the members",
         "Allotinus --[fabius:]--> Allotinus fabius,",
         "Love, --[cheat]--> Steal: Love,",
         "1918 --[great]--> Lakes Navy",
@@ -251,6 +250,7 @@
         "Zoetermeer --[oost]--> railway station:",
         "The --[station]--> was opened",
         "Tamaki, --[mie:]--> Tamaki town",
-        "July --[2021,]--> the town"
+        "July --[2021,]--> the town",
+        "Tachikawa-minami --[station:]--> Tachikawa-Minami Station"
     ]
 }
