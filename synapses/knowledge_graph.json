@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Quispe Sisa,",
-        "European",
         "E502: 502",
         "Nové",
         "nad Metují:",
@@ -99,10 +97,11 @@
         "Tachikawa-minami",
         "Tachikawa-Minami Station",
         "Music",
-        "Executive Airport:"
+        "Executive Airport:",
+        "Ivar",
+        "Ivar Leveraas"
     ],
     "edges": [
-        "Love, --[cheat]--> Steal: Love,",
         "1918 --[great]--> Lakes Navy",
         "Proby --[american]--> singer, songwriter,",
         "Cypherotylus --[californicus:]--> Cypherotylus californicus,",
@@ -251,6 +250,7 @@
         "Tamaki, --[mie:]--> Tamaki town",
         "July --[2021,]--> the town",
         "Tachikawa-minami --[station:]--> Tachikawa-Minami Station",
-        "Music --[city]--> Executive Airport:"
+        "Music --[city]--> Executive Airport:",
+        "Ivar --[leveraas:]--> Ivar Leveraas"
     ]
 }
