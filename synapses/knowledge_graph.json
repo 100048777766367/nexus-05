@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Akram Tawfik",
-        "Quispe",
         "Quispe Sisa,",
         "European",
         "E502: 502",
@@ -99,10 +97,11 @@
         "July",
         "the town",
         "Tachikawa-minami",
-        "Tachikawa-Minami Station"
+        "Tachikawa-Minami Station",
+        "Music",
+        "Executive Airport:"
     ],
     "edges": [
-        "Allotinus --[fabius:]--> Allotinus fabius,",
         "Love, --[cheat]--> Steal: Love,",
         "1918 --[great]--> Lakes Navy",
         "Proby --[american]--> singer, songwriter,",
@@ -251,6 +250,7 @@
         "The --[station]--> was opened",
         "Tamaki, --[mie:]--> Tamaki town",
         "July --[2021,]--> the town",
-        "Tachikawa-minami --[station:]--> Tachikawa-Minami Station"
+        "Tachikawa-minami --[station:]--> Tachikawa-Minami Station",
+        "Music --[city]--> Executive Airport:"
     ]
 }
