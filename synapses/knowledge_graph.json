@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "9,20",
-        "Margo",
         "Margo Humphrey",
         "She",
         "Master Fine",
@@ -99,10 +97,11 @@
         "2007",
         "Cup (athletics):",
         "This",
-        "the 27t"
+        "the 27t",
+        "Coca-cola",
+        "Plant (Fort"
     ],
     "edges": [
-        "Cypherotylus --[californicus:]--> Cypherotylus californicus,",
         "Satsuma --[kiriko:]--> Satsuma kiriko",
         "Was --[manufactured]--> the Satsuma",
         "Vellingshøj --[railway]--> station: Vellingshøj",
@@ -251,6 +250,7 @@
         "Music --[city]--> Executive Airport:",
         "Ivar --[leveraas:]--> Ivar Leveraas",
         "2007 --[european]--> Cup (athletics):",
-        "This --[was]--> the 27t"
+        "This --[was]--> the 27t",
+        "Coca-cola --[bottling]--> Plant (Fort"
     ]
 }
