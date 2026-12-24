@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Margo Humphrey",
-        "She",
         "Master Fine",
         "Caulfield:",
         "Welsh stand-up",
@@ -99,10 +97,11 @@
         "This",
         "the 27t",
         "Coca-cola",
-        "Plant (Fort"
+        "Plant (Fort",
+        "Lobke",
+        "Eijk: Lobke"
     ],
     "edges": [
-        "Satsuma --[kiriko:]--> Satsuma kiriko",
         "Was --[manufactured]--> the Satsuma",
         "Vellingshøj --[railway]--> station: Vellingshøj",
         "Pterostylis --[lingua:]--> Pterostylis lingua,",
@@ -251,6 +250,7 @@
         "Ivar --[leveraas:]--> Ivar Leveraas",
         "2007 --[european]--> Cup (athletics):",
         "This --[was]--> the 27t",
-        "Coca-cola --[bottling]--> Plant (Fort"
+        "Coca-cola --[bottling]--> Plant (Fort",
+        "Lobke --[van]--> Eijk: Lobke"
     ]
 }
