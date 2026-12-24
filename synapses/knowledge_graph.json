@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "E502: 502",
-        "Nové",
-        "nad Metují:",
-        "Has",
         "9,20",
         "Margo",
         "Margo Humphrey",
@@ -99,11 +95,13 @@
         "Music",
         "Executive Airport:",
         "Ivar",
-        "Ivar Leveraas"
+        "Ivar Leveraas",
+        "2007",
+        "Cup (athletics):",
+        "This",
+        "the 27t"
     ],
     "edges": [
-        "1918 --[great]--> Lakes Navy",
-        "Proby --[american]--> singer, songwriter,",
         "Cypherotylus --[californicus:]--> Cypherotylus californicus,",
         "Satsuma --[kiriko:]--> Satsuma kiriko",
         "Was --[manufactured]--> the Satsuma",
@@ -251,6 +249,8 @@
         "July --[2021,]--> the town",
         "Tachikawa-minami --[station:]--> Tachikawa-Minami Station",
         "Music --[city]--> Executive Airport:",
-        "Ivar --[leveraas:]--> Ivar Leveraas"
+        "Ivar --[leveraas:]--> Ivar Leveraas",
+        "2007 --[european]--> Cup (athletics):",
+        "This --[was]--> the 27t"
     ]
 }
