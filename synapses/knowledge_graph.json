@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Welsh stand-up",
-        "joint winner",
         "Esteiro",
         "The Esteiro",
         "Sir",
@@ -99,10 +97,11 @@
         "Lobke",
         "Eijk: Lobke",
         "Mathilde",
-        "Rosalind Mathilde"
+        "Rosalind Mathilde",
+        "Salad",
+        "Eccentrics: Salad"
     ],
     "edges": [
-        "Vellingshøj --[railway]--> station: Vellingshøj",
         "Pterostylis --[lingua:]--> Pterostylis lingua,",
         "Arie --[reich:]--> Arie Reich",
         "Beth --[reinhard:]--> Beth Reinhard",
@@ -251,6 +250,7 @@
         "This --[was]--> the 27t",
         "Coca-cola --[bottling]--> Plant (Fort",
         "Lobke --[van]--> Eijk: Lobke",
-        "Mathilde --[franck:]--> Rosalind Mathilde"
+        "Mathilde --[franck:]--> Rosalind Mathilde",
+        "Salad --[bowl]--> Eccentrics: Salad"
     ]
 }
