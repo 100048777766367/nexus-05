@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Esteiro",
-        "The Esteiro",
         "Sir",
         "Shaw-Stewart, 8th",
         "Exoneura",
@@ -99,10 +97,11 @@
         "Mathilde",
         "Rosalind Mathilde",
         "Salad",
-        "Eccentrics: Salad"
+        "Eccentrics: Salad",
+        "Jehoshaphat:",
+        "according the"
     ],
     "edges": [
-        "Pterostylis --[lingua:]--> Pterostylis lingua,",
         "Arie --[reich:]--> Arie Reich",
         "Beth --[reinhard:]--> Beth Reinhard",
         "She --[best]--> known",
@@ -251,6 +250,7 @@
         "Coca-cola --[bottling]--> Plant (Fort",
         "Lobke --[van]--> Eijk: Lobke",
         "Mathilde --[franck:]--> Rosalind Mathilde",
-        "Salad --[bowl]--> Eccentrics: Salad"
+        "Salad --[bowl]--> Eccentrics: Salad",
+        "Jehoshaphat: --[jehoshaphat,]--> according the"
     ]
 }
