@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Master Fine",
-        "Caulfield:",
         "Welsh stand-up",
         "joint winner",
         "Esteiro",
@@ -99,10 +97,11 @@
         "Coca-cola",
         "Plant (Fort",
         "Lobke",
-        "Eijk: Lobke"
+        "Eijk: Lobke",
+        "Mathilde",
+        "Rosalind Mathilde"
     ],
     "edges": [
-        "Was --[manufactured]--> the Satsuma",
         "Vellingshøj --[railway]--> station: Vellingshøj",
         "Pterostylis --[lingua:]--> Pterostylis lingua,",
         "Arie --[reich:]--> Arie Reich",
@@ -251,6 +250,7 @@
         "2007 --[european]--> Cup (athletics):",
         "This --[was]--> the 27t",
         "Coca-cola --[bottling]--> Plant (Fort",
-        "Lobke --[van]--> Eijk: Lobke"
+        "Lobke --[van]--> Eijk: Lobke",
+        "Mathilde --[franck:]--> Rosalind Mathilde"
     ]
 }
