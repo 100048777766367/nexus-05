@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bedford",
-        "station: Bedford",
         "Risa",
         "Ana Theresia",
         "Socialist",
@@ -99,10 +97,11 @@
         "Mariusz",
         "Mariusz Kałużny",
         "Has",
-        "leader Law"
+        "leader Law",
+        "Hermann",
+        "Hermann Gauch"
     ],
     "edges": [
-        "Newton-with-scales: --[newton-with-scales]--> village and",
         "Battle --[saint-pierre:]--> The Battle",
         "Krishna: --[tottempudi]--> Krishna was",
         "Known --[for]--> directing revolut",
@@ -251,6 +250,7 @@
         "Jehoshaphat: --[jehoshaphat,]--> according the",
         "Beverly --[hills,]--> 90210 season",
         "Mariusz --[kałużny:]--> Mariusz Kałużny",
-        "Has --[served]--> leader Law"
+        "Has --[served]--> leader Law",
+        "Hermann --[gauch:]--> Hermann Gauch"
     ]
 }
