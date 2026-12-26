@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sir",
-        "Shaw-Stewart, 8th",
         "Exoneura",
         "Exoneura clarissima,",
         "Northern",
@@ -99,10 +97,11 @@
         "Salad",
         "Eccentrics: Salad",
         "Jehoshaphat:",
-        "according the"
+        "according the",
+        "Beverly",
+        "90210 season"
     ],
     "edges": [
-        "Arie --[reich:]--> Arie Reich",
         "Beth --[reinhard:]--> Beth Reinhard",
         "She --[best]--> known",
         "Newton-with-scales: --[newton-with-scales]--> village and",
@@ -251,6 +250,7 @@
         "Lobke --[van]--> Eijk: Lobke",
         "Mathilde --[franck:]--> Rosalind Mathilde",
         "Salad --[bowl]--> Eccentrics: Salad",
-        "Jehoshaphat: --[jehoshaphat,]--> according the"
+        "Jehoshaphat: --[jehoshaphat,]--> according the",
+        "Beverly --[hills,]--> 90210 season"
     ]
 }
