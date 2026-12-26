@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Risa",
-        "Ana Theresia",
         "Socialist",
         "(Mexico): Socialist",
         "Tom",
@@ -99,10 +97,11 @@
         "Has",
         "leader Law",
         "Hermann",
-        "Hermann Gauch"
+        "Hermann Gauch",
+        "Pont",
+        "The Pont"
     ],
     "edges": [
-        "Battle --[saint-pierre:]--> The Battle",
         "Krishna: --[tottempudi]--> Krishna was",
         "Known --[for]--> directing revolut",
         "Swerve --[(drink):]--> Swerve was",
@@ -251,6 +250,7 @@
         "Beverly --[hills,]--> 90210 season",
         "Mariusz --[kałużny:]--> Mariusz Kałużny",
         "Has --[served]--> leader Law",
-        "Hermann --[gauch:]--> Hermann Gauch"
+        "Hermann --[gauch:]--> Hermann Gauch",
+        "Pont --[bir-hakeim:]--> The Pont"
     ]
 }
