@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Exoneura",
-        "Exoneura clarissima,",
-        "Northern",
-        "wren: The",
         "Bedford",
         "station: Bedford",
         "Risa",
@@ -99,11 +95,13 @@
         "Jehoshaphat:",
         "according the",
         "Beverly",
-        "90210 season"
+        "90210 season",
+        "Mariusz",
+        "Mariusz Kałużny",
+        "Has",
+        "leader Law"
     ],
     "edges": [
-        "Beth --[reinhard:]--> Beth Reinhard",
-        "She --[best]--> known",
         "Newton-with-scales: --[newton-with-scales]--> village and",
         "Battle --[saint-pierre:]--> The Battle",
         "Krishna: --[tottempudi]--> Krishna was",
@@ -251,6 +249,8 @@
         "Mathilde --[franck:]--> Rosalind Mathilde",
         "Salad --[bowl]--> Eccentrics: Salad",
         "Jehoshaphat: --[jehoshaphat,]--> according the",
-        "Beverly --[hills,]--> 90210 season"
+        "Beverly --[hills,]--> 90210 season",
+        "Mariusz --[kałużny:]--> Mariusz Kałużny",
+        "Has --[served]--> leader Law"
     ]
 }
