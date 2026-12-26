@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Socialist",
-        "(Mexico): Socialist",
-        "Tom",
-        "(wrestler): Thomas",
         "Tamworth",
         "station, New",
         "Oise's",
@@ -99,11 +95,13 @@
         "Hermann",
         "Hermann Gauch",
         "Pont",
-        "The Pont"
+        "The Pont",
+        "Ibuki,",
+        "Ibuki was",
+        "Mount",
+        "dominates the"
     ],
     "edges": [
-        "Krishna: --[tottempudi]--> Krishna was",
-        "Known --[for]--> directing revolut",
         "Swerve --[(drink):]--> Swerve was",
         "Weber --[test:]--> The Weber",
         "Can --[detect]--> unilateral (one-sided)",
@@ -251,6 +249,8 @@
         "Mariusz --[kałużny:]--> Mariusz Kałużny",
         "Has --[served]--> leader Law",
         "Hermann --[gauch:]--> Hermann Gauch",
-        "Pont --[bir-hakeim:]--> The Pont"
+        "Pont --[bir-hakeim:]--> The Pont",
+        "Ibuki, --[shiga:]--> Ibuki was",
+        "Mount --[ibuki]--> dominates the"
     ]
 }
