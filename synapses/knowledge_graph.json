@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tamworth",
-        "station, New",
         "Oise's",
         "constituency: The",
         "Newton",
@@ -99,10 +97,11 @@
         "Ibuki,",
         "Ibuki was",
         "Mount",
-        "dominates the"
+        "dominates the",
+        "Francisco",
+        "1st Marquess"
     ],
     "edges": [
-        "Swerve --[(drink):]--> Swerve was",
         "Weber --[test:]--> The Weber",
         "Can --[detect]--> unilateral (one-sided)",
         "Wanhua --[station]--> (Foshan Metro):",
@@ -251,6 +250,7 @@
         "Hermann --[gauch:]--> Hermann Gauch",
         "Pont --[bir-hakeim:]--> The Pont",
         "Ibuki, --[shiga:]--> Ibuki was",
-        "Mount --[ibuki]--> dominates the"
+        "Mount --[ibuki]--> dominates the",
+        "Francisco --[armero,]--> 1st Marquess"
     ]
 }
