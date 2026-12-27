@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Newton",
-        "Newton McFaul",
         "What",
         "Night Knows:",
         "The",
@@ -99,10 +97,11 @@
         "Francisco",
         "1st Marquess",
         "Factories",
-        "1948: The"
+        "1948: The",
+        "Atlas",
+        "Mine: The"
     ],
     "edges": [
-        "Can --[detect]--> unilateral (one-sided)",
         "Wanhua --[station]--> (Foshan Metro):",
         "Shangshu --[township:]--> Shangshu Township",
         "2020, --[has]--> seven villa",
@@ -251,6 +250,7 @@
         "Ibuki, --[shiga:]--> Ibuki was",
         "Mount --[ibuki]--> dominates the",
         "Francisco --[armero,]--> 1st Marquess",
-        "Factories --[act]--> 1948: The"
+        "Factories --[act]--> 1948: The",
+        "Atlas --[coal]--> Mine: The"
     ]
 }
