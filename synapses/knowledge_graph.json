@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Oise's",
-        "constituency: The",
         "Newton",
         "Newton McFaul",
         "What",
@@ -99,10 +97,11 @@
         "Mount",
         "dominates the",
         "Francisco",
-        "1st Marquess"
+        "1st Marquess",
+        "Factories",
+        "1948: The"
     ],
     "edges": [
-        "Weber --[test:]--> The Weber",
         "Can --[detect]--> unilateral (one-sided)",
         "Wanhua --[station]--> (Foshan Metro):",
         "Shangshu --[township:]--> Shangshu Township",
@@ -251,6 +250,7 @@
         "Pont --[bir-hakeim:]--> The Pont",
         "Ibuki, --[shiga:]--> Ibuki was",
         "Mount --[ibuki]--> dominates the",
-        "Francisco --[armero,]--> 1st Marquess"
+        "Francisco --[armero,]--> 1st Marquess",
+        "Factories --[act]--> 1948: The"
     ]
 }
