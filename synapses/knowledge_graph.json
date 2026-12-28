@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The",
-        "York Times",
-        "Dêrong",
-        "Dêrong County",
         "Henham",
         "Henham Park",
         "Jay",
@@ -99,11 +95,13 @@
         "Atlas",
         "Mine: The",
         "Jody",
-        "Jody Lee"
+        "Jody Lee",
+        "Marguerite",
+        "Marguerite Yourcenar",
+        "Winner",
+        "Prix"
     ],
     "edges": [
-        "Shangshu --[township:]--> Shangshu Township",
-        "2020, --[has]--> seven villa",
         "Anal --[sphincterotomy:]--> Anal sphincterotomy",
         "George --[fairchild:]--> George Thompson",
         "University --[the]--> Basque Country:",
@@ -251,6 +249,8 @@
         "Francisco --[armero,]--> 1st Marquess",
         "Factories --[act]--> 1948: The",
         "Atlas --[coal]--> Mine: The",
-        "Jody --[latham:]--> Jody Lee"
+        "Jody --[latham:]--> Jody Lee",
+        "Marguerite --[yourcenar:]--> Marguerite Yourcenar",
+        "Winner --[the]--> Prix"
     ]
 }
