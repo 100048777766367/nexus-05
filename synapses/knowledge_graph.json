@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "What",
-        "Night Knows:",
         "The",
         "York Times",
         "Dêrong",
@@ -99,10 +97,11 @@
         "Factories",
         "1948: The",
         "Atlas",
-        "Mine: The"
+        "Mine: The",
+        "Jody",
+        "Jody Lee"
     ],
     "edges": [
-        "Wanhua --[station]--> (Foshan Metro):",
         "Shangshu --[township:]--> Shangshu Township",
         "2020, --[has]--> seven villa",
         "Anal --[sphincterotomy:]--> Anal sphincterotomy",
@@ -251,6 +250,7 @@
         "Mount --[ibuki]--> dominates the",
         "Francisco --[armero,]--> 1st Marquess",
         "Factories --[act]--> 1948: The",
-        "Atlas --[coal]--> Mine: The"
+        "Atlas --[coal]--> Mine: The",
+        "Jody --[latham:]--> Jody Lee"
     ]
 }
