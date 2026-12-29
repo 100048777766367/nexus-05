@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Henham",
-        "Henham Park",
-        "Jay",
-        "(footballer, born",
         "Zbigniew",
         "Zbigniew Zieliński",
         "Barasaurus:",
@@ -99,11 +95,13 @@
         "Marguerite",
         "Marguerite Yourcenar",
         "Winner",
-        "Prix"
+        "Prix",
+        "Full",
+        "(novel): Full",
+        "Wodehouse,",
+        "published the"
     ],
     "edges": [
-        "Anal --[sphincterotomy:]--> Anal sphincterotomy",
-        "George --[fairchild:]--> George Thompson",
         "University --[the]--> Basque Country:",
         "First --[upper]--> Peru campaign:",
         "Glatt --[group:]--> The Glatt",
@@ -251,6 +249,8 @@
         "Atlas --[coal]--> Mine: The",
         "Jody --[latham:]--> Jody Lee",
         "Marguerite --[yourcenar:]--> Marguerite Yourcenar",
-        "Winner --[the]--> Prix"
+        "Winner --[the]--> Prix",
+        "Full --[moon]--> (novel): Full",
+        "Wodehouse, --[first]--> published the"
     ]
 }
