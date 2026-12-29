@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Zbigniew",
-        "Zbigniew Zieliński",
         "Barasaurus:",
         "extinct genus",
         "Léon",
@@ -99,10 +97,11 @@
         "Full",
         "(novel): Full",
         "Wodehouse,",
-        "published the"
+        "published the",
+        "Miguel",
+        "Miguel Ángel"
     ],
     "edges": [
-        "University --[the]--> Basque Country:",
         "First --[upper]--> Peru campaign:",
         "Glatt --[group:]--> The Glatt",
         "The --[penguin]--> Cafe Orchestra",
@@ -251,6 +250,7 @@
         "Marguerite --[yourcenar:]--> Marguerite Yourcenar",
         "Winner --[the]--> Prix",
         "Full --[moon]--> (novel): Full",
-        "Wodehouse, --[first]--> published the"
+        "Wodehouse, --[first]--> published the",
+        "Miguel --[lunghi:]--> Miguel Ángel"
     ]
 }
