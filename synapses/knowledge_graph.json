@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Barasaurus:",
-        "extinct genus",
-        "Léon",
-        "Léon Bruxelles",
         "French ind",
         "Sierakowice,",
         "Voivodeship: Sierakowice",
@@ -99,11 +95,13 @@
         "Wodehouse,",
         "published the",
         "Miguel",
-        "Miguel Ángel"
+        "Miguel Ángel",
+        "Paraguayan",
+        "The guaraní",
+        "The",
+        "divided into"
     ],
     "edges": [
-        "First --[upper]--> Peru campaign:",
-        "Glatt --[group:]--> The Glatt",
         "The --[penguin]--> Cafe Orchestra",
         "Keith --[boanas:]--> Keith Robert",
         "Route --[129]--> Florida:",
@@ -251,6 +249,8 @@
         "Winner --[the]--> Prix",
         "Full --[moon]--> (novel): Full",
         "Wodehouse, --[first]--> published the",
-        "Miguel --[lunghi:]--> Miguel Ángel"
+        "Miguel --[lunghi:]--> Miguel Ángel",
+        "Paraguayan --[guaraní:]--> The guaraní",
+        "The --[guaraní]--> divided into"
     ]
 }
