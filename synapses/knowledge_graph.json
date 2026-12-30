@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "French ind",
-        "Sierakowice,",
         "Voivodeship: Sierakowice",
         "the gmina",
         "Sant'ippolito",
@@ -99,10 +97,11 @@
         "Paraguayan",
         "The guaraní",
         "The",
-        "divided into"
+        "divided into",
+        "Piero",
+        "Piero Matías"
     ],
     "edges": [
-        "The --[penguin]--> Cafe Orchestra",
         "Keith --[boanas:]--> Keith Robert",
         "Route --[129]--> Florida:",
         "Route --[129]--> (US 129)",
@@ -251,6 +250,7 @@
         "Wodehouse, --[first]--> published the",
         "Miguel --[lunghi:]--> Miguel Ángel",
         "Paraguayan --[guaraní:]--> The guaraní",
-        "The --[guaraní]--> divided into"
+        "The --[guaraní]--> divided into",
+        "Piero --[campos:]--> Piero Matías"
     ]
 }
