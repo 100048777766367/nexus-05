@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Voivodeship: Sierakowice",
-        "the gmina",
-        "Sant'ippolito",
-        "Sant'Ippolito: Sant’Ippolito",
         "Rutan",
         "The Rutan",
         "Rabia",
@@ -99,11 +95,13 @@
         "The",
         "divided into",
         "Piero",
-        "Piero Matías"
+        "Piero Matías",
+        "Thomas",
+        "James: Thomas",
+        "Made",
+        "contributions the"
     ],
     "edges": [
-        "Keith --[boanas:]--> Keith Robert",
-        "Route --[129]--> Florida:",
         "Route --[129]--> (US 129)",
         "Runs --[miles]--> (142 km)",
         "Tampines --[secondary]--> School: Tampines",
@@ -251,6 +249,8 @@
         "Miguel --[lunghi:]--> Miguel Ángel",
         "Paraguayan --[guaraní:]--> The guaraní",
         "The --[guaraní]--> divided into",
-        "Piero --[campos:]--> Piero Matías"
+        "Piero --[campos:]--> Piero Matías",
+        "Thomas --[potts]--> James: Thomas",
+        "Made --[important]--> contributions the"
     ]
 }
