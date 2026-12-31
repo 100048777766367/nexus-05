@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "friend Adnan",
-        "Pstrążna:",
-        "village the",
-        "Him",
         "Him 1930",
         "Coulure:",
         "viticultural hazard",
@@ -99,11 +95,13 @@
         "Glack:",
         "hamlet and",
         "South",
-        "raised spo"
+        "raised spo",
+        "Florida",
+        "Road 607:",
+        "Km)",
+        "its southern"
     ],
     "edges": [
-        "Tampines --[secondary]--> School: Tampines",
-        "Three --[sides]--> One: Three",
         "Romance: --[romance]--> 2008 Thai",
         "Charles --[alexander]--> MacMunn: Charles",
         "Baleares-class --[frigate:]--> The Baleares",
@@ -251,6 +249,8 @@
         "Thomas --[potts]--> James: Thomas",
         "Made --[important]--> contributions the",
         "Glack: --[glack,]--> hamlet and",
-        "South --[ballykelly,]--> raised spo"
+        "South --[ballykelly,]--> raised spo",
+        "Florida --[state]--> Road 607:",
+        "Km) --[from]--> its southern"
     ]
 }
