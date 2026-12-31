@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Him 1930",
-        "Coulure:",
         "viticultural hazard",
         "Eubanks",
         "United States",
@@ -99,10 +97,11 @@
         "Florida",
         "Road 607:",
         "Km)",
-        "its southern"
+        "its southern",
+        "Lever",
+        "Factory: The"
     ],
     "edges": [
-        "Romance: --[romance]--> 2008 Thai",
         "Charles --[alexander]--> MacMunn: Charles",
         "Baleares-class --[frigate:]--> The Baleares",
         "The --[ships]--> were",
@@ -251,6 +250,7 @@
         "Glack: --[glack,]--> hamlet and",
         "South --[ballykelly,]--> raised spo",
         "Florida --[state]--> Road 607:",
-        "Km) --[from]--> its southern"
+        "Km) --[from]--> its southern",
+        "Lever --[brothers]--> Factory: The"
     ]
 }
