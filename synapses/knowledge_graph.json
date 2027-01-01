@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "United States",
-        "Manjapai:",
-        "2014 Indian",
-        "Ragavan",
         "debut",
         "Galoot: The",
         "Directed",
@@ -99,11 +95,13 @@
         "Lever",
         "Factory: The",
         "Thomas'",
-        "Green Hammerton:"
+        "Green Hammerton:",
+        "Slovenská",
+        "Slovenská televízia",
+        "Was",
+        "1991 the"
     ],
     "edges": [
-        "Baleares-class --[frigate:]--> The Baleares",
-        "The --[ships]--> were",
         "Victory --[tower]--> (Dallas): The",
         "Andriy --[isayenko:]--> Andriy Mykolayovych",
         "Was --[designated]--> Merited Artist",
@@ -251,6 +249,8 @@
         "Florida --[state]--> Road 607:",
         "Km) --[from]--> its southern",
         "Lever --[brothers]--> Factory: The",
-        "Thomas' --[church,]--> Green Hammerton:"
+        "Thomas' --[church,]--> Green Hammerton:",
+        "Slovenská --[televízia:]--> Slovenská televízia",
+        "Was --[created]--> 1991 the"
     ]
 }
