@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "debut",
-        "Galoot: The",
         "Directed",
         "Bain the",
         "Pania:",
@@ -99,10 +97,11 @@
         "Slovenská",
         "Slovenská televízia",
         "Was",
-        "1991 the"
+        "1991 the",
+        "(septa):",
+        "T2, formerly"
     ],
     "edges": [
-        "Victory --[tower]--> (Dallas): The",
         "Andriy --[isayenko:]--> Andriy Mykolayovych",
         "Was --[designated]--> Merited Artist",
         "The --[tree]--> (2001 film):",
@@ -251,6 +250,7 @@
         "Lever --[brothers]--> Factory: The",
         "Thomas' --[church,]--> Green Hammerton:",
         "Slovenská --[televízia:]--> Slovenská televízia",
-        "Was --[created]--> 1991 the"
+        "Was --[created]--> 1991 the",
+        "(septa): --[the]--> T2, formerly"
     ]
 }
