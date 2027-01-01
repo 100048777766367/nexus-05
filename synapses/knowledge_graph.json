@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "viticultural hazard",
-        "Eubanks",
         "United States",
         "Manjapai:",
         "2014 Indian",
@@ -99,10 +97,11 @@
         "Km)",
         "its southern",
         "Lever",
-        "Factory: The"
+        "Factory: The",
+        "Thomas'",
+        "Green Hammerton:"
     ],
     "edges": [
-        "Charles --[alexander]--> MacMunn: Charles",
         "Baleares-class --[frigate:]--> The Baleares",
         "The --[ships]--> were",
         "Victory --[tower]--> (Dallas): The",
@@ -251,6 +250,7 @@
         "South --[ballykelly,]--> raised spo",
         "Florida --[state]--> Road 607:",
         "Km) --[from]--> its southern",
-        "Lever --[brothers]--> Factory: The"
+        "Lever --[brothers]--> Factory: The",
+        "Thomas' --[church,]--> Green Hammerton:"
     ]
 }
