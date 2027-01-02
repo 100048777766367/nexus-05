@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Directed",
-        "Bain the",
-        "Pania:",
-        "often styled",
         "Manchester",
         "New Jersey:",
         "State",
@@ -99,11 +95,13 @@
         "Was",
         "1991 the",
         "(septa):",
-        "T2, formerly"
+        "T2, formerly",
+        "Oranje",
+        "Groningen: Christelijke",
+        "Its",
+        "first and"
     ],
     "edges": [
-        "Andriy --[isayenko:]--> Andriy Mykolayovych",
-        "Was --[designated]--> Merited Artist",
         "The --[tree]--> (2001 film):",
         "European --[route]--> E30: European",
         "Je'kel --[foster:]--> Je'Kel Reshard",
@@ -251,6 +249,8 @@
         "Thomas' --[church,]--> Green Hammerton:",
         "Slovenská --[televízia:]--> Slovenská televízia",
         "Was --[created]--> 1991 the",
-        "(septa): --[the]--> T2, formerly"
+        "(septa): --[the]--> T2, formerly",
+        "Oranje --[nassau]--> Groningen: Christelijke",
+        "Its --[female]--> first and"
     ]
 }
